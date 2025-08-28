@@ -1,0 +1,4 @@
+# Requirements mínimos para app_streamlit_minimo.py
+streamlit>=1.28.0
+numpy>=1.21.0
+pandas>=1.3.0
